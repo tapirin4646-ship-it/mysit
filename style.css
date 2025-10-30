@@ -1,0 +1,598 @@
+.kaisei-decol-regular {
+    font-family: "Kaisei Decol", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
+body{
+    margin: 0px;
+    background-color: #F0F0F2;
+    opacity: 0.8;
+    background-image:  linear-gradient(#E1DFF2 1px, transparent 1px), linear-gradient(to right, #E1DFF2 1px, #F0F0F2 1px);
+    background-size: 20px 20px;
+    width: auto;
+    font-family: "Kaisei Decol", serif;
+    color: #504A59;
+}
+
+a {
+color:#504A59;
+}
+
+a:hover{
+    color: #E4C4F2;
+}
+
+#menu{
+    margin: 0;
+    padding: 0px;
+    width: 100%;
+    display: flex;
+    background-color: #E1DFF2;
+    list-style-type: none;
+    font-family: "Kaisei Decol", serif;
+
+
+}
+
+#menu li{
+    width: 100%;
+    height: 40px;
+    float: left;
+    background-color:#E1DFF2;
+    text-align: center;
+}
+
+#menu li a{
+    text-decoration: none;
+    font-size: 160%;
+    color:black;
+    height: 40px;
+    display: block;
+    
+}
+
+#menu li a:hover{
+    color: #E4C4F2;
+}
+
+#top{
+    color: #0d0d0d;;
+    background: color #f2f2f2;
+}
+
+video{
+    width: 100%;    
+    height: auto;   
+    display: block;
+}
+
+#middle{
+    margin: 0;
+    padding: 0px;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 80px; /* フッターの高さ分余裕を作る */
+}
+
+#bottom{
+    padding-bottom: 80px;
+}
+
+#middle ul{
+    list-style-type: none;
+
+}
+
+
+
+#menuhome li {
+    width: 100%;            /* 各項目が全幅を使う */
+    text-align: center;
+    margin: 15px 0; /* 画像間の余白 */
+}
+
+
+#menuhome {
+    display: flex;
+    flex-direction: column; /* 縦並び */
+    align-items: center;    /* 横方向の中央寄せ（保険） */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menuhome li a {
+    display: block;
+    width: 50%;            /* 画像の横幅（画面の半分） */
+    height: 150px;         /* 画像の高さ */
+    margin: 0 auto;        /* ← 中央寄せのポイント！ */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    text-indent: -9999px;
+}
+
+/* 各メニュー画像 */
+#menuhome li.abouth a    { background-image: url("img/about.png"); }
+#menuhome li.workh a     { background-image: url("img/work.png"); }
+#menuhome li.likeh a     { background-image: url("img/like.png"); }
+#menuhome li.contacth a  { background-image: url("img/contact.png"); }
+
+
+/*about*/
+
+#ore {
+    display: block;        /* 画像をブロック要素化 → marginが効く */
+    width: 200px;          /* ← 小さくする（好みで100〜300pxに調整） */
+    height: auto;          /* 縦横比を保つ */
+    margin: 20px auto;     /* 中央寄せ */
+    border-radius: 10px;   /* （おまけ）角を少し丸める */
+}
+
+
+
+/* like */
+
+#like{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3列で均等に */
+    gap: 20px; /* 項目の間隔 */
+    padding: 20px;
+    list-style: none;
+}
+
+#like li{ 
+text-indent: -9999px;
+text-decoration: none;
+  list-style-type: none;
+  position: relative;
+  aspect-ratio: 1 / 1; 
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#like li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 画像を枠いっぱいに表示 */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+#like li.nono a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/nono.png) no-repeat center/cover;
+}
+
+#like li.nono a:hover {
+    background: url(like/img/nono2.png) no-repeat center/cover;
+}
+
+#like li.tuku a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/tuku.png) no-repeat center/cover;
+}
+#like li.tuku a:hover {
+    background: url(like/img/tuku2.png) no-repeat center/cover;
+}
+
+#like li.sui a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/suisei.png) no-repeat center/cover;
+}
+#like li.sui a:hover {
+    background: url(like/img/suisei2.png) no-repeat center/cover;
+}
+#like li.towa a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/towa.png) no-repeat center/cover;
+}
+#like li.towa a:hover {
+    background: url(like/img/towa2.png) no-repeat center/cover;
+}
+
+#like li.rui a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/rui.png) no-repeat center/cover;
+}
+#like li.rui a:hover {
+    background: url(like/img/rui2.png) no-repeat center/cover;
+}
+
+#like li.zn a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/zn.png) no-repeat center/cover;
+}
+#like li.zn a:hover {
+    background: url(like/img/zn2.png) no-repeat center/cover;
+}
+
+#like li.ima a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/ima.png) no-repeat center/cover;
+}
+#like li.ima a:hover {
+    background: url(like/img/ima2.png) no-repeat center/cover;
+}
+
+#like li.kako a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/kako.png) no-repeat center/cover;
+}
+#like li.kako a:hover {
+    background: url(like/img/kako2.png) no-repeat center/cover;
+}
+
+#like li.sato a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(like/img/sato.png) no-repeat center/cover;
+}
+#like li.sato a:hover {
+    background: url(like/img/sato2.png) no-repeat center/cover;
+}
+
+/*lile ko*/
+/* likemiddle全体 */
+#likemiddle {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    min-height: calc(100vh - 40px);
+}
+
+/* 左画像固定 */
+#nonoleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/nonot.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+
+#tukuleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/tukut.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#suileft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/suiseit.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#towaleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/towat.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#ruileft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/ruit.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#znleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/znt.webp') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#imaleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/imat.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#kakoleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/kakot.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#satoleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('like/img/satot.webp') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+/* 右側コンテンツ */
+#right {
+    margin-left: 50%; /* 左画像分のスペース */
+    width: 50%;
+    height: calc(100vh - 40px); /* 左に合わせる */
+    padding: 20px 40px;
+    box-sizing: border-box;
+    overflow-y: auto; /* スクロール可能 */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #333;
+    line-height: 1.4; /* 行間を狭く */
+    z-index: 1;
+    padding-bottom: 80px; /* フッターの高さ分余裕を作る */
+
+}
+
+/* 動画コンテナ（16:9固定） */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9アスペクト比 */
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/*work*/
+
+#work{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3列で均等に */
+    gap: 20px; /* 項目の間隔 */
+    padding: 20px;
+    list-style: none;
+}
+
+#work li{ 
+text-indent: -9999px;
+text-decoration: none;
+  list-style-type: none;
+  position: relative;
+  aspect-ratio: 1 / 1; 
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#work li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 画像を枠いっぱいに表示 */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+#work li.omya a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/oomya.png) no-repeat center/cover;
+}
+
+#work li.omya a:hover {
+    filter: brightness(1.2);
+}
+
+#work li.antny a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/antnysm.png) no-repeat center/cover;
+}
+#work li.antny a:hover {
+    filter: brightness(1.2);
+}
+
+#work li.haco a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/hacorogo.jpeg) no-repeat center/cover;
+}
+#work li.haco a:hover {
+    filter: brightness(1.2);
+}
+#work li.mrsmfot a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/nonofot.png) no-repeat center/cover;
+}
+#work li.mrsmfot a:hover {
+    filter: brightness(1.2);
+}
+
+#work li.frst a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/flstsm.png) no-repeat center/cover;
+}
+#work li.frst a:hover {
+    filter: brightness(1.2);
+}
+
+#work li.cub a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url(work/img/cubsm.png) no-repeat center/cover;
+}
+#work li.cub a:hover {
+    filter: brightness(1.2);
+}
+
+/*work syousai*/
+
+#frstleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/flst.jpg') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#anleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/antny.jpg') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#ooleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/oomya.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#nofotleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/nonofot.png') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+#cubleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/cubzenntai.jpeg') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+#hacoleft {
+    position: fixed;
+    top: 40px; /* メニュー下 */
+    left: 0;
+    width: 50%;
+    height: calc(100vh - 40px);
+    background: url('work/img/hacorogo.jpeg') no-repeat center center;
+    background-size: contain; /* 画像全体を表示 */
+    z-index: 0;
+}
+
+
+
+
+footer {
+    position: fixed;        /* ← これを追加！固定化される */
+    left: 0;
+    bottom: 0;              /* 画面の下に固定 */
+    width: 100%;
+    background-color: #f2f2f2;
+    padding: 10px 0;
+    text-align: center;
+    box-sizing: border-box;
+    z-index: 10;            /* 左画像より前面に表示 */
+}
+
+/* フッターリスト */
+#foot {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#foot li {
+    margin: 0 10px;
+}
+
+
+
+
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+    #nonoleft {
+        position: relative;
+        width: 100%;
+        height: 40vh;
+        top: 0;
+    }
+    #right {
+        margin-left: 0;
+        width: 100%;
+        height: auto;
+    }
+    .video-container {
+        padding-top: 56.25%;
+    }
+}
